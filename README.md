@@ -158,6 +158,4 @@ If you're building for **low-resource languages and African communities**, I'm h
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ashuza11&style=flat-square)
-
 </div>
